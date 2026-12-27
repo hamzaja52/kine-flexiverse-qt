@@ -1,0 +1,9 @@
+build*/
+*.pro.user*
+*.o
+*.exe
+moc_*
+ui_*.h
+qrc_*
+.env
+data/

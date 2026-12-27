@@ -52,6 +52,6 @@ Le script de création de la base n'est pas inclus. Tables utilisées : `TABLE_P
 
 Projet réalisé en groupe par [hamzaja52](https://github.com/hamzaja52) (Hamza Jamai), [haifaa17](https://github.com/haifaa17), [yasminzioudi](https://github.com/yasminzioudi), [Raifguizani](https://github.com/Raifguizani), [ahmeddhia2003](https://github.com/ahmeddhia2003) et [SfaxiAmir](https://github.com/SfaxiAmir).
 
-**Ma contribution (Hamza)** : module de gestion des patients et son intégration avec le module employés.
+**Ma contribution (Hamza)** : module de gestion des patients, intégration avec le module employés et participation à la partie Arduino.
 
 Ce dépôt est une copie nettoyée du projet, publiée avec l'accord du groupe et de l'enseignant : identifiants, clés d'API et données personnelles ont été retirés.
